@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>30</y>
+      <w>240</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>CuentaBancaria
+--
+- titular: String
+- fechaDeApertura: Date
+- claveBancaria: int
+- CBU: String
+- tipo: String
+- saldo: double = 0
+--
++ obtenerSaldoActual(double): void
++ depositar(double): double
++ extraer(double): double
++ ultimosDigitiosCBU(): void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

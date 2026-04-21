@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <help_text/>
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>20</x>
+      <y>20</y>
+      <w>210</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>Persona
+--
+- apellido: String
+- nombre: String
+- fechaNacimiento: Date
+- domicilio: String
+--
++ nombreCompleto(): String
++ edadActual(int): int
++ esMayor(int): boolean
++ cambiarNombre(String): void
++ cambiarApellido(String): void
++ cambiarNombrCompl(String, String): void
++ mostrarInfo(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

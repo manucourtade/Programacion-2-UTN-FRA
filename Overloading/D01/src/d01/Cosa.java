@@ -28,18 +28,20 @@ public class Cosa {
     }
     
     public String mostrar() {
-        return entero + "-" + cadena + "-" + fecha;
+        return entero + " - " + cadena + " - " + fecha.toLocaleString();
     }
     
     public static String mostrar(Cosa c){
-        return c.cadena + "-" + c.fecha + "-" + c.entero;
+        return c.mostrar();
     }
     
     public static void main(String[] args) {
         Cosa c = new Cosa();
+        Date hoy = new Date();
+        
         c.establecerValor(10);
         c.establecerValor("Hola Mundo");
-        c.establecerValor(new Date());
+        c.establecerValor(hoy);
      
         System.out.println(c.mostrar());
         System.out.println(Cosa.mostrar(c));

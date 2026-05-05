@@ -32,36 +32,6 @@ public class Pluma {
         this.tinta = tinta;
         this.cantidad = cantidad;
     }
-    // GETTERS & SETTERS
-
-    public String getMarca() {
-        return marca;
-    }
-
-    public void setMarca(String marca) {
-        this.marca = marca;
-    }
-
-    public Tinta getTinta() {
-        return tinta;
-    }
-
-    public void setTinta(Tinta tinta) {
-        this.tinta = tinta;
-    }
-
-    public int getCantidad() {
-        return cantidad;
-    }
-
-    public void setCantidad(int cantidad) {
-        this.cantidad = cantidad;
-    }
-    public void setMarcaTintaCantidad(String marca, Tinta tinta, int cantidad) {
-        this.marca = marca;
-        this.tinta = tinta;
-        this.cantidad = cantidad;
-    }
     
     // METODO DE INSTANCIA
     public String mostrar() {
@@ -76,11 +46,12 @@ public class Pluma {
     
     // METODOS DE CLASE
     public static boolean sonIguales(Pluma p, Tinta t){
-        return p.tinta.equals(t);
+        return Tinta.sonIguales(p.tinta, t);
     }
     
     public static boolean sonDistintos(Pluma p, Tinta t){
-        return (!Pluma.sonIguales(p, t));
+        //return Tinta.sonDistintos(p.tinta, t);
+        return ! Pluma.sonIguales(p, t);
     }
     
     public static Pluma add(Pluma p, Tinta t) {
@@ -89,10 +60,11 @@ public class Pluma {
     }
     
     public static Pluma remove(Pluma p, Tinta t) {
-        if (p.cantidad <= 0) return p;
-        if (Pluma.sonIguales(p, t)) p.cantidad--;
-            return p;
+        if (p.cantidad > 0 && Pluma.sonIguales(p, t)) {
+            p.cantidad--;
         }
+        return p;
+    }
     
     
 }

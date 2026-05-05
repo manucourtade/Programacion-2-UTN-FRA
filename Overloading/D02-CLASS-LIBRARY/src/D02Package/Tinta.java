@@ -63,11 +63,11 @@ public class Tinta {
     }
     
     public static boolean sonIguales(Tinta t1, Tinta t2) {
-        return t1.equals(t2);
+         return t1.color == t2.color && t1.tipo == t2.tipo;
     }
     
     public static boolean sonDistintos(Tinta t1, Tinta t2) {
-        return (!Tinta.sonIguales(t1, t2));
+        return !Tinta.sonIguales(t1, t2);
     }
     
     
